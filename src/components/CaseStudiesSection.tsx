@@ -96,8 +96,8 @@ export default function CaseStudiesSection({ onSelectTopic }: CaseStudiesSection
           </div>
 
           {activeStep && (
-            <div className="rounded-lg bg-light-surface-container-lowest px-gutter-md py-gutter-sm border border-light-outline-variant/50 flex items-start justify-between gap-gutter-md">
-              <p className="font-body text-body-sm text-light-on-surface-variant">
+            <div className="rounded-lg bg-light-surface-container-lowest px-3.5 py-2.5 border border-light-outline-variant/50 flex items-center justify-between gap-3">
+              <p className="font-body text-body-sm leading-snug text-light-on-surface-variant m-0">
                 <span className="font-title text-light-on-surface">{activeStep.title}:</span>{' '}
                 {activeStep.summary}
               </p>
@@ -105,9 +105,9 @@ export default function CaseStudiesSection({ onSelectTopic }: CaseStudiesSection
                 type="button"
                 onClick={() => setActiveStepId(null)}
                 aria-label="Close step description"
-                className="text-light-on-surface-variant hover:text-light-on-surface shrink-0 cursor-pointer"
+                className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-light-on-surface-variant hover:bg-light-surface-container-high hover:text-light-on-surface leading-none transition-colors cursor-pointer"
               >
-                <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
+                <span className="material-symbols-outlined text-[16px]" aria-hidden="true">
                   close
                 </span>
               </button>

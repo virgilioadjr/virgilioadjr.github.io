@@ -119,7 +119,7 @@ export default function App() {
             </span>
           </div>
           <p className="font-body text-body-sm text-light-on-surface-variant">
-            © 2026 Technical Specialist Portfolio
+            © 2026 VAD.JR. All rights reserved.
           </p>
         </div>
       </footer>
