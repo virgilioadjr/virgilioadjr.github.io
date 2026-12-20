@@ -6,9 +6,12 @@ interface ServicesSectionProps {
 
 export default function ServicesSection({ onSelectService }: ServicesSectionProps) {
   return (
-    <section id="services" className="bg-light-surface-container-low py-section-lg px-page-margin">
-      <div className="mx-auto max-w-[1200px] flex flex-col gap-gutter-xl">
-        <div className="mx-auto max-w-3xl text-center flex flex-col items-center gap-gutter-sm">
+    <section
+      id="services"
+      className="bg-light-surface-container-low py-12 sm:py-16 lg:py-section-lg px-4 sm:px-6 lg:px-page-margin"
+    >
+      <div className="mx-auto max-w-[1200px] flex flex-col gap-8 lg:gap-gutter-xl">
+        <div className="mx-auto max-w-3xl text-center flex flex-col items-center gap-3 sm:gap-gutter-sm">
           <span className="inline-flex items-center rounded-full bg-psi-blue-soft px-3.5 py-1.5 font-label text-label-md text-light-primary">
             Services
           </span>
@@ -21,11 +24,11 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-gutter-lg items-stretch">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-4 sm:gap-5 lg:gap-gutter-lg items-stretch">
           {SERVICES.map((service) => (
             <article
               key={service.id}
-              className={`h-full ${service.colSpanClass} rounded-xl bg-light-surface-container-lowest p-gutter-lg border border-light-outline-variant/50 shadow-[0_1px_3px_rgba(25,28,35,0.06)] flex flex-col gap-gutter-md`}
+              className={`h-full ${service.colSpanClass} rounded-xl bg-light-surface-container-lowest p-5 sm:p-gutter-lg border border-light-outline-variant/50 shadow-[0_1px_3px_rgba(25,28,35,0.06)] flex flex-col gap-4 sm:gap-gutter-md`}
             >
               <header className="flex items-center gap-gutter-md">
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-psi-blue-soft text-light-primary">

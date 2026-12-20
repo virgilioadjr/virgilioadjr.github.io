@@ -31,9 +31,12 @@ export default function CaseStudiesSection({ onSelectTopic }: CaseStudiesSection
   const activeStep = APPROACH_STEPS.find((step) => step.id === activeStepId) ?? null;
 
   return (
-    <section id="case-studies" className="bg-light-surface py-section-lg px-page-margin">
-      <div className="mx-auto max-w-[1200px] flex flex-col gap-gutter-xl">
-        <div className="mx-auto max-w-3xl text-center flex flex-col items-center gap-gutter-sm">
+    <section
+      id="case-studies"
+      className="bg-light-surface py-12 sm:py-16 lg:py-section-lg px-4 sm:px-6 lg:px-page-margin"
+    >
+      <div className="mx-auto max-w-[1200px] flex flex-col gap-8 lg:gap-gutter-xl">
+        <div className="mx-auto max-w-3xl text-center flex flex-col items-center gap-3 sm:gap-gutter-sm">
           <span className="inline-flex items-center rounded-full bg-psi-blue-soft px-3.5 py-1.5 font-label text-label-md text-light-primary">
             Case Studies
           </span>
@@ -48,7 +51,7 @@ export default function CaseStudiesSection({ onSelectTopic }: CaseStudiesSection
         </div>
 
         {/* My Approach 5-Step Material Stepper */}
-        <div className="rounded-xl bg-light-surface-container-low p-gutter-lg border border-light-outline-variant/50 flex flex-col gap-gutter-md">
+        <div className="rounded-xl bg-light-surface-container-low p-5 sm:p-gutter-lg border border-light-outline-variant/50 flex flex-col gap-4 sm:gap-gutter-md">
           <div className="flex items-center justify-between flex-wrap gap-gutter-sm">
             <span className="font-title text-title-md text-light-on-surface">My Approach</span>
             <span className="font-body text-body-sm text-light-on-surface-variant">
@@ -56,7 +59,7 @@ export default function CaseStudiesSection({ onSelectTopic }: CaseStudiesSection
             </span>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-md">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 sm:gap-gutter-md">
             {APPROACH_STEPS.map((step, index) => {
               const isActive = activeStepId === step.id;
               return (
@@ -65,7 +68,7 @@ export default function CaseStudiesSection({ onSelectTopic }: CaseStudiesSection
                   type="button"
                   onClick={() => setActiveStepId((prev) => (prev === step.id ? null : step.id))}
                   aria-expanded={isActive}
-                  className={`rounded-lg p-gutter-md border flex items-center gap-gutter-md text-left transition-colors duration-state-change ease-state-change cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary ${
+                  className={`rounded-lg p-3.5 sm:p-gutter-md border flex items-center gap-3 sm:gap-gutter-md text-left transition-colors duration-state-change ease-state-change cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary ${
                     index === 4 ? 'sm:col-span-2 lg:col-span-1' : ''
                   } ${
                     isActive
@@ -113,12 +116,12 @@ export default function CaseStudiesSection({ onSelectTopic }: CaseStudiesSection
         </div>
 
         {/* Featured Case Studies 2x2 Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5 lg:gap-gutter-lg items-stretch">
           {CASE_STUDIES.map((study) => (
             <article
               key={study.id}
               onClick={() => setSelectedStudy(study)}
-              className="group h-full rounded-xl bg-light-surface-container-lowest p-gutter-xl border border-light-outline-variant/50 shadow-[0_1px_3px_rgba(25,28,35,0.06)] flex flex-col gap-gutter-md transition-all duration-state-change ease-state-change hover:border-light-primary/60 hover:shadow-[0_4px_14px_rgba(25,28,35,0.08)] cursor-pointer"
+              className="group h-full rounded-xl bg-light-surface-container-lowest p-5 sm:p-6 lg:p-gutter-xl border border-light-outline-variant/50 shadow-[0_1px_3px_rgba(25,28,35,0.06)] flex flex-col gap-4 sm:gap-gutter-md transition-all duration-state-change ease-state-change hover:border-light-primary/60 hover:shadow-[0_4px_14px_rgba(25,28,35,0.08)] cursor-pointer"
             >
               <div className="flex items-center justify-between gap-gutter-sm">
                 <span className="rounded-full bg-psi-blue-soft px-3 py-1 font-mono tabular-nums text-mono-md text-light-primary">
@@ -158,14 +161,14 @@ export default function CaseStudiesSection({ onSelectTopic }: CaseStudiesSection
       {/* Case Study Detail Modal */}
       {selectedStudy && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-light-on-surface/45 p-gutter-md backdrop-blur-[2px]"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-light-on-surface/45 p-4 sm:p-gutter-md backdrop-blur-[2px]"
           onClick={() => setSelectedStudy(null)}
           role="dialog"
           aria-modal="true"
           aria-labelledby="case-study-modal-title"
         >
           <div
-            className="w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-xl bg-light-surface-container-lowest p-gutter-xl border border-light-outline-variant/60 shadow-[0_12px_40px_rgba(25,28,35,0.2)] flex flex-col gap-gutter-lg"
+            className="w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-xl bg-light-surface-container-lowest p-5 sm:p-6 lg:p-gutter-xl border border-light-outline-variant/60 shadow-[0_12px_40px_rgba(25,28,35,0.2)] flex flex-col gap-5 sm:gap-gutter-lg"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-start justify-between gap-gutter-md">
