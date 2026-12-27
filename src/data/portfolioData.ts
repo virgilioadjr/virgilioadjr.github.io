@@ -61,6 +61,7 @@ export interface ExperienceRole {
 
 export const NAV_ITEMS: NavItem[] = [
   { label: 'About Me', href: '#about', id: 'about' },
+  { label: 'Websites', href: '#projects', id: 'projects' },
   { label: 'Case Studies', href: '#case-studies', id: 'case-studies' },
   { label: 'Services', href: '#services', id: 'services' },
   { label: 'Technology', href: '#technology', id: 'technology' },
@@ -190,9 +191,9 @@ export const CASE_STUDIES: CaseStudy[] = [
       'Re-test desktop and mobile layouts to ensure animations and forms remain intact.',
     ],
     outcomes: [
-      'Cleaner critical rendering path and faster perceived load speed',
-      'Reduced payload weight through image and asset optimization',
-      'Consistent real-user responsiveness across mobile and desktop viewports',
+      'Identify the largest contributors to slow initial rendering',
+      'Prioritize image, script, stylesheet, and caching improvements',
+      'Validate page behavior and user experience after each change',
     ],
   },
   {
@@ -212,9 +213,9 @@ export const CASE_STUDIES: CaseStudy[] = [
       'Roll out verified updates with post-deployment regression checks.',
     ],
     outcomes: [
-      'Stable WordPress installations free of recurring conflict regressions',
-      'Recoverable backup procedures and safer staging-first update workflows',
-      'Ongoing security monitoring and predictable maintenance routines',
+      'Isolate likely causes of plugin, theme, and configuration issues',
+      'Use backups and staging to reduce deployment risk',
+      'Document fixes and verify key site functionality after updates',
     ],
   },
   {
@@ -234,9 +235,9 @@ export const CASE_STUDIES: CaseStudy[] = [
       'Verify fixes in Search Console and monitor ongoing website health signals.',
     ],
     outcomes: [
-      'Cleaner crawl paths and accurately indexed priority pages',
-      'Consistent title, meta description, and structural tag coverage',
-      'Fewer technical SEO warnings across routine site health audits',
+      'Identify indexing, crawlability, metadata, and internal-link issues',
+      'Prioritize technical fixes for important pages',
+      'Recheck affected URLs and signals in Search Console',
     ],
   },
   {
@@ -256,9 +257,9 @@ export const CASE_STUDIES: CaseStudy[] = [
       'Document working confirmation flows and monitor critical inquiry endpoints.',
     ],
     outcomes: [
-      'Reliable lead capture forms and properly routed CRM submissions',
-      'Accurate analytics tracking aligned with real user interactions',
-      'Frictionless responsive navigation and interactive controls',
+      'Verify form validation, confirmation states, and delivery paths',
+      'Check CRM and analytics integrations where access is available',
+      'Test key interactions across desktop and mobile devices',
     ],
   },
 ];
