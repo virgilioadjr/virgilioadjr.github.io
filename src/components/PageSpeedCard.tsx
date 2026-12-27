@@ -210,7 +210,7 @@ export default function PageSpeedCard({ onRequestAudit }: PageSpeedCardProps) {
             disabled={isAnalyzing}
             className="inline-flex items-center justify-center rounded-md bg-light-primary-container px-gutter-lg py-2.5 text-light-on-primary-container font-label text-label-lg whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change hover:bg-light-primary disabled:opacity-75 cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
           >
-            {isAnalyzing ? 'Analyzing...' : 'Analyze'}
+            {isAnalyzing ? 'Preparing...' : 'Preview sample'}
           </button>
         </div>
 
