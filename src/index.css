@@ -185,3 +185,94 @@
     }
   }
 }
+
+
+/* VAD.JR architectural line-art hero */
+.vad-hero {
+  --vad-blue: #1459D9;
+  --vad-ink: #17243a;
+  --vad-muted: #66758b;
+  --vad-paper: #fbfcff;
+  --vad-rule: rgba(20, 89, 217, .2);
+  position: relative;
+  overflow: hidden;
+  min-height: min(790px, calc(100svh - 72px));
+  padding: 76px clamp(20px, 5vw, 76px) 34px;
+  color: var(--vad-ink);
+  background: var(--vad-paper);
+  border-bottom: 1px solid var(--vad-rule);
+  transition: background-color .25s ease, color .25s ease;
+}
+.vad-hero-dark {
+  --vad-ink: #e9f0ff;
+  --vad-muted: #a2b1c9;
+  --vad-paper: #0b1424;
+  --vad-rule: rgba(105, 153, 255, .25);
+  --vad-blue: #6d9cff;
+}
+.vad-hero-inner {
+  width: min(1320px, 100%);
+  min-height: 570px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(300px, .82fr) minmax(0, 1.45fr);
+  align-items: center;
+  gap: clamp(28px, 4vw, 72px);
+}
+.vad-hero-copy { position: relative; z-index: 2; max-width: 510px; }
+.vad-hero-kicker { display:flex; align-items:center; gap:12px; margin-bottom:54px; font:600 12px/1.2 var(--font-mono); letter-spacing:.13em; color:var(--vad-ink); }
+.vad-hero-kicker i { color:var(--vad-blue); font-style:normal; }
+.vad-mark { display:grid; place-items:center; width:34px; height:34px; border:1px solid var(--vad-blue); color:var(--vad-blue); font:700 18px/1 var(--font-display); transform:skew(-8deg); }
+.vad-eyebrow { display:flex; align-items:center; gap:9px; color:var(--vad-blue); font:600 10px/1.5 var(--font-mono); letter-spacing:.12em; margin-bottom:22px; }
+.vad-live-dot { width:7px; height:7px; border-radius:50%; background:var(--vad-blue); box-shadow:0 0 0 4px color-mix(in srgb, var(--vad-blue) 14%, transparent); }
+.vad-hero h1 { margin:0; color:var(--vad-ink); font:700 clamp(42px, 5.2vw, 76px)/.99 var(--font-display); letter-spacing:-.065em; }
+.vad-hero h1 em { color:var(--vad-blue); font-style:normal; }
+.vad-intro { max-width:440px; margin:26px 0 0; color:var(--vad-muted); font:400 16px/1.8 var(--font-body); }
+.vad-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:30px; }
+.vad-button { display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:48px; padding:0 21px; border:1px solid var(--vad-blue); border-radius:2px; font:600 12px/1 var(--font-mono); letter-spacing:.02em; text-decoration:none; transition:transform .2s ease, background .2s ease, color .2s ease; }
+.vad-button:hover { transform:translateY(-2px); }
+.vad-button-primary { color:#fff; background:#1459D9; }
+.vad-button-secondary { color:var(--vad-blue); background:transparent; }
+.vad-meta { display:flex; align-items:center; gap:12px; margin-top:58px; color:var(--vad-muted); font:500 9px/1.5 var(--font-mono); letter-spacing:.1em; }
+.vad-meta-line { width:42px; height:1px; background:var(--vad-blue); }
+.vad-hero-art { position:relative; min-width:0; padding:24px 0 16px; }
+.vad-art-label,.vad-art-caption { display:flex; justify-content:space-between; gap:16px; color:var(--vad-muted); font:500 9px/1.4 var(--font-mono); letter-spacing:.1em; }
+.vad-art-label { padding:0 5% 8px; border-bottom:1px solid var(--vad-rule); }
+.vad-art-caption { padding:9px 5% 0; border-top:1px solid var(--vad-rule); }
+.vad-blueprint { display:block; width:100%; overflow:visible; color:var(--vad-blue); }
+.vad-blueprint path,.vad-blueprint text { vector-effect:non-scaling-stroke; }
+.blueprint-guides { fill:none; stroke:currentColor; stroke-width:.8; opacity:.2; }
+.blueprint-crane { fill:none; stroke:currentColor; stroke-width:2; opacity:.85; }
+.blueprint-fill { fill:currentColor; opacity:.1; }
+.blueprint-letters text { fill:none; stroke:currentColor; stroke-width:1.6; font:900 154px/1 Arial,sans-serif; letter-spacing:-10px; paint-order:stroke; }
+.blueprint-letters path { fill:none; stroke:currentColor; stroke-width:1.25; opacity:.68; }
+.blueprint-scaffold { fill:none; stroke:currentColor; stroke-width:1.35; opacity:.82; }
+.blueprint-hatch { stroke:currentColor; stroke-width:1; opacity:.5; }
+.blueprint-workers { fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+.blueprint-measurements { fill:none; stroke:currentColor; stroke-width:.8; opacity:.55; }
+.blueprint-measurements text { fill:currentColor; stroke:none; font:9px var(--font-mono); letter-spacing:2px; }
+.vad-theme-toggle { position:absolute; top:22px; right:clamp(20px,5vw,76px); display:flex; align-items:center; gap:8px; padding:9px 12px; border:1px solid var(--vad-rule); border-radius:2px; background:transparent; color:var(--vad-ink); cursor:pointer; font:600 9px var(--font-mono); letter-spacing:.1em; }
+.vad-theme-toggle:hover { border-color:var(--vad-blue); color:var(--vad-blue); }
+.vad-hero-bottom { width:min(1320px,100%); margin:25px auto 0; padding-top:14px; border-top:1px solid var(--vad-rule); display:flex; align-items:center; justify-content:space-between; color:var(--vad-muted); font:500 9px var(--font-mono); letter-spacing:.1em; }
+.vad-hero-bottom a { display:grid; place-items:center; width:30px; height:30px; border:1px solid var(--vad-rule); color:var(--vad-blue); }
+@media (max-width: 900px) {
+  .vad-hero { padding-top:76px; }
+  .vad-hero-inner { grid-template-columns:1fr; gap:26px; min-height:0; }
+  .vad-hero-copy { max-width:680px; }
+  .vad-hero-kicker { margin-bottom:34px; }
+  .vad-meta { margin-top:32px; }
+  .vad-hero-art { max-width:780px; width:100%; margin:0 auto; }
+}
+@media (max-width: 560px) {
+  .vad-hero { padding:76px 18px 24px; }
+  .vad-hero h1 { font-size:clamp(40px,12vw,58px); }
+  .vad-intro { font-size:14px; }
+  .vad-hero-kicker { margin-bottom:30px; }
+  .vad-hero-bottom { font-size:8px; gap:10px; }
+  .vad-hero-bottom span:last-child { max-width:115px; text-align:right; line-height:1.5; }
+  .vad-art-label,.vad-art-caption { font-size:7px; }
+  .blueprint-letters text { font-size:150px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vad-hero,.vad-button { transition:none; }
+}

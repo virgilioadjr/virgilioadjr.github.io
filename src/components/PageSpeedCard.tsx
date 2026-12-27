@@ -188,6 +188,12 @@ export default function PageSpeedCard({ onRequestAudit }: PageSpeedCardProps) {
 
   return (
     <div className="rounded-xl bg-light-surface-container-lowest p-5 sm:p-6 lg:p-gutter-xl shadow-[0_1px_3px_rgba(25,28,35,0.08),0_8px_24px_rgba(25,28,35,0.05)] border border-light-outline-variant/50 flex flex-col gap-5 sm:gap-6 lg:gap-gutter-xl">
+      <div className="flex flex-col gap-1">
+        <p className="font-label text-label-md text-light-primary">Interactive portfolio demo</p>
+        <p className="font-body text-body-sm text-light-on-surface-variant">
+          This preview uses illustrative sample scores. It does not run a live PageSpeed Insights test or retrieve data from the website entered.
+        </p>
+      </div>
       {/* URL Input + Analyze Bar */}
       <form onSubmit={handleAnalyze} className="flex flex-col gap-gutter-xs" noValidate>
         <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm">
@@ -210,7 +216,7 @@ export default function PageSpeedCard({ onRequestAudit }: PageSpeedCardProps) {
             disabled={isAnalyzing}
             className="inline-flex items-center justify-center rounded-md bg-light-primary-container px-gutter-lg py-2.5 text-light-on-primary-container font-label text-label-lg whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change hover:bg-light-primary disabled:opacity-75 cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
           >
-            {isAnalyzing ? 'Analyzing...' : 'Analyze'}
+            {isAnalyzing ? 'Preparing...' : 'Preview sample'}
           </button>
         </div>
 
