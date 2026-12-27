@@ -188,6 +188,12 @@ export default function PageSpeedCard({ onRequestAudit }: PageSpeedCardProps) {
 
   return (
     <div className="rounded-xl bg-light-surface-container-lowest p-5 sm:p-6 lg:p-gutter-xl shadow-[0_1px_3px_rgba(25,28,35,0.08),0_8px_24px_rgba(25,28,35,0.05)] border border-light-outline-variant/50 flex flex-col gap-5 sm:gap-6 lg:gap-gutter-xl">
+      <div className="flex flex-col gap-1">
+        <p className="font-label text-label-md text-light-primary">Interactive portfolio demo</p>
+        <p className="font-body text-body-sm text-light-on-surface-variant">
+          This preview uses illustrative sample scores. It does not run a live PageSpeed Insights test or retrieve data from the website entered.
+        </p>
+      </div>
       {/* URL Input + Analyze Bar */}
       <form onSubmit={handleAnalyze} className="flex flex-col gap-gutter-xs" noValidate>
         <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm">
